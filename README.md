@@ -1,8 +1,8 @@
 # docker-lidarr
 
 [![auto-update](https://github.com/digrouz/docker-lidarr/actions/workflows/auto-update.yml/badge.svg)](https://github.com/digrouz/docker-lidarr/actions/workflows/auto-update.yml)
-[![update-alpine](https://github.com/digrouz/docker-lidarr/actions/workflows/update-alpine.yml/badge.svg)](https://github.com/digrouz/docker-lidarr/actions/workflows/update-alpine.yml)
 [![dockerhub](https://github.com/digrouz/docker-lidarr/actions/workflows/dockerhub.yml/badge.svg)](https://github.com/digrouz/docker-lidarr/actions/workflows/dockerhub.yml)
+[![package-list](https://github.com/digrouz/docker-lidarr/actions/workflows/package-list.yml/badge.svg)](https://github.com/digrouz/docker-lidarr/actions/workflows/package-list.yml)
 ![Docker Pulls](https://img.shields.io/docker/pulls/digrouz/lidarr)
 
 Installs Lidarr into a Linux Container
