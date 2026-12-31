@@ -14,8 +14,8 @@ Installs Lidarr into a Linux Container
 Several tag are available:
 
 * latest: see alpine-core
-* alpine: see alpine-core
-* alpine-core: [Dockerfile_alpine-core](https://github.com/digrouz/docker-lidarr/blob/master/Dockerfile_alpine-core)
+* alpine-core: see alpine
+* alpine: [Dockerfile_alpine](https://github.com/digrouz/docker-lidarr/blob/master/Dockerfile_alpine)
 
 ## Description
 
